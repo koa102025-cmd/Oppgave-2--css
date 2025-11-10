@@ -1,0 +1,77 @@
+* {
+	margin: 0;
+	font-family: "Lexend Deca", sans-serif;
+
+	box-sizing: border-box;
+	color: hsl(0, 0%, 95%);
+	font-size: 15px;
+}
+
+body {
+	height: 100svh;
+	width: 100svw;
+}
+
+main {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 250px;
+}
+
+article {
+	height: 450px;
+	width: 250px;
+	overflow: hidden;
+}
+
+#article1 {
+	background-color: hsl(31, 77%, 52%);
+	border-radius: 8px 0px 0px 8px;
+}
+
+#article2 {
+	background-color: hsl(184, 100%, 22%);
+}
+
+#article3 {
+	background-color: hsl(179, 100%, 13%);
+	border-radius: 0px 8px 8px 0px;
+}
+
+img {
+	margin: 30px 35px;
+}
+
+h1 {
+	margin: 0px 35px;
+	font-family: "Big Shoulders", sans-serif;
+
+	font-weight: 700;
+	font-size: 30px;
+}
+
+p {
+	color: hsla(0, 0%, 100%, 0.75);
+	margin: 30px 35px;
+}
+
+button {
+	padding: 10px 20px;
+	border-radius: 20px;
+	border-style: none;
+	cursor: pointer;
+	margin: 50px 35px;
+}
+
+#btn-1 {
+	color: hsl(31, 77%, 52%);
+}
+
+#btn-2 {
+	color: hsl(184, 100%, 22%);
+}
+
+#btn-3 {
+	color: hsl(179, 100%, 13%);
+}
